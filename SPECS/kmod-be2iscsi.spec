@@ -27,7 +27,7 @@
 
 Name:             kmod-%{pkg}
 Version:          4.18.0
-Release:          257%{?dist}
+Release:          326%{?dist}
 Summary:          Emulex OneConnectOpen-iSCSI (%{pkg}) driver
 
 License:          GPLv2
@@ -119,5 +119,8 @@ find %{buildroot}/lib/modules -type f -name \*.ko -exec chmod u+x \{\} \+
 
 
 %changelog
+* Thu Jul 29 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0-326
+- Rebuild for 4.18.0-326.el8
+
 * Fri Jul 23 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18-257
 - Initial version
