@@ -1,6 +1,6 @@
 %global pkg be2iscsi
 
-%global kernel_version_min 4.18.0-305.el8
+%global driver_version 4.18.0-305.el8
 
 %global kernel_version 4.18.0-305.12.1.el8_4
 
@@ -27,7 +27,7 @@ Summary:          Emulex OneConnectOpen-iSCSI (%{pkg}) driver
 License:          GPLv2
 URL:              https://www.kernel.org/
 
-Source0:          %{pkg}-%{kernel_version_min}.tar.xz
+Source0:          %{pkg}-%{driver_version}.tar.xz
 Patch1:           0001-add-deprecated-ids-be3.patch
 Patch2:           0002-add-deprecated-ids-be2.patch
 
@@ -74,7 +74,7 @@ BladeEngine 3 (BE3) devices:
 
 
 %prep
-%autosetup -p1 -n %{pkg}-%{kernel_version_min}
+%autosetup -p1 -n %{pkg}-%{driver_version}
 
 
 %build
