@@ -2,7 +2,7 @@
 
 %global driver_version 5.14.0-1.el9
 
-%global kernel_version 5.14.0-86.el9
+%global kernel_version 5.14.0-92.el9
 
 %global debug_package %{nil}
 
@@ -17,7 +17,7 @@
 
 Name:             kmod-%{pkg}
 Version:          5.14.0.1
-Release:          31%{?dist}
+Release:          32%{?dist}
 Summary:          Emulex OneConnectOpen-iSCSI (%{pkg}) driver
 
 License:          GPLv2
@@ -146,6 +146,9 @@ fi
 
 
 %changelog
+* Fri May 27 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.14.0.1-32
+- Rebuild for 5.14.0-92.el9
+
 * Fri May 27 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.14.0.1-31
 - Rebuild for 5.14.0-86.el9
 
