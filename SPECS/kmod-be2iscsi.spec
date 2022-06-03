@@ -2,7 +2,7 @@
 
 %global driver_version 4.18.0-358.el8
 
-%global kernel_version 4.18.0-383.el8
+%global kernel_version 4.18.0-394.el8
 
 %global _use_internal_dependency_generator 0
 %global __find_requires /usr/lib/rpm/redhat/find-requires
@@ -21,7 +21,7 @@
 
 Name:             kmod-%{pkg}
 Version:          4.18.0.358
-Release:          4%{?dist}
+Release:          5%{?dist}
 Summary:          Emulex OneConnectOpen-iSCSI (%{pkg}) driver
 
 License:          GPLv2
@@ -156,6 +156,9 @@ fi
 
 
 %changelog
+* Fri Jun 03 2022 Kmods SIG <sig-kmods@centosproject.org> - 4.18.0.358-5
+- Rebuild for 4.18.0-394.el8
+
 * Wed Apr 20 2022 Kmods SIG <sig-kmods@centosproject.org> - 4.18.0.358-4
 - Rebuild for 4.18.0-383.el8
 
